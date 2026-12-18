@@ -71,13 +71,13 @@ RET_OUT = 2
 # パス解決設定
 BASE_DIR = Path(__file__).resolve().parent
 FONT_PATH = str(BASE_DIR / "assets" / "font" / "umplus_j10r.bdf")
-RESOURCE_PATH = str(BASE_DIR / "assets" / "osekkai2.pyxres")
+RESOURCE_PATH = str(BASE_DIR / "assets" / "dino_game.pyxres")
 PROMPT_PATH = BASE_DIR / "npc_prompt.toml"
 
 # LLMモデルパス
-MODEL_PATH = Path("../models/LFM2.5-1.2B-JP-202606-Q4_K_M.gguf")
-# MODEL_PATH = Path("../models/Qwen3.5-0.8B-Q4_K_M.gguf")
-# MODEL_PATH = Path("../models/Phi-4-mini-instruct-Q4_K_M.gguf")
+MODEL_PATH = Path("./models/LFM2.5-1.2B-JP-202606-Q4_K_M.gguf")
+# MODEL_PATH = Path("./models/Qwen3.5-0.8B-Q4_K_M.gguf")
+# MODEL_PATH = Path("./models/Phi-4-mini-instruct-Q4_K_M.gguf")
 
 def btn_jump():
     return (

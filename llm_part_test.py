@@ -9,19 +9,19 @@ from pathlib import Path
 import pyxel
 from llama_cpp import Llama
 
-#MODEL_PATH = "../models/gemma-3n-E2B-it-Q4_K_M.gguf"
-#MODEL_PATH = "../models/LFM3-1.7B-Q4_K_M.gguf"
+#MODEL_PATH = "./models/gemma-3n-E2B-it-Q4_K_M.gguf"
+#MODEL_PATH = "./models/LFM3-1.7B-Q4_K_M.gguf"
 
-#MODEL_PATH = "../models/gemma-3-1b-it-Q4_K_M.gguf"
-#MODEL_PATH = "../models/gemma-3-1b-it_Q4_K_M.gguf"
-#MODEL_PATH = "../models/gemma-2-2b-jpn-it-Q4_K_M.gguf"
-#MODEL_PATH = "../models/Qwen3-0.6B-Q8_0.gguf"
+#MODEL_PATH = "./models/gemma-3-1b-it-Q4_K_M.gguf"
+#MODEL_PATH = "./models/gemma-3-1b-it_Q4_K_M.gguf"
+#MODEL_PATH = "./models/gemma-2-2b-jpn-it-Q4_K_M.gguf"
+#MODEL_PATH = "./models/Qwen3-0.6B-Q8_0.gguf"
 
-#MODEL_PATH = "../models/Qwen3.5-0.8B-Q4_K_M.gguf"
-#MODEL_PATH = "../models/Phi-4-mini-instruct-Q4_K_M.gguf"
-MODEL_PATH = "../models/LFM2.5-1.2B-JP-202606-Q4_K_M.gguf"
-#MODEL_PATH = "../models/llama-3.2-1b-instruct-q4_k_m.gguf"
-#MODEL_PATH = "../models/Qwen3.5-4B-Q4_K_M.gguf"
+#MODEL_PATH = "./models/Qwen3.5-0.8B-Q4_K_M.gguf"
+#MODEL_PATH = "./models/Phi-4-mini-instruct-Q4_K_M.gguf"
+MODEL_PATH = "./models/LFM2.5-1.2B-JP-202606-Q4_K_M.gguf"
+#MODEL_PATH = "./models/llama-3.2-1b-instruct-q4_k_m.gguf"
+#MODEL_PATH = "./models/Qwen3.5-4B-Q4_K_M.gguf"
 
 FONT_PATH = "./assets/font/umplus_j12r.bdf"
 PROMPT_PATH = Path(__file__).with_name("npc_prompt.toml")

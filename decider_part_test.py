@@ -8,8 +8,8 @@ from llama_cpp import Llama
 
 # 1. 確実にロードできる軽量モデルを読み込む (logits_all=Trueが肝です)
 llm = Llama(
-    # model_path="../models/llama-3.2-1b-instruct-q4_k_m.gguf", 
-    model_path = "../models/LFM2.5-1.2B-JP-202606-Q4_K_M.gguf",
+    # model_path="./models/llama-3.2-1b-instruct-q4_k_m.gguf", 
+    model_path = "./models/LFM2.5-1.2B-JP-202606-Q4_K_M.gguf",
     n_ctx=1024,
     n_threads=4,
     logits_all=True, # 全トークンの確率（スコア）を保持する
